@@ -13,35 +13,3 @@ All contributors participated in building the combined LinuxX project. The proje
 
 
 
-  How the Application Works
-
-
-LinuxX follows a modular architecture:
-                     USER
-                       │
-                       ▼
-                  main.sh
-                Main Menu
-                       │
-          ┌────────────┼────────────┐
-          ▼            ▼            ▼
-      System       Network        File
-      Monitor      Toolkit       Manager
-          │            │            │
-          └────────────┼────────────┘
-                       │
-          ┌────────────┼────────────┐
-          ▼            ▼            ▼
-       Process       Backup       Security
-       Manager       Utility      Checker
-          │            │            │
-          └────────────┼────────────┘
-                       ▼
-              Linux Utilities
-                       │
-                       ▼
-                 Display Results
-                       │
-                       ▼
-                 Main Menu
-The main controller is responsible for loading the modules, displaying the menu, accepting and validating selections, handling navigation, and exiting the application. Each module performs its own task using native Linux utilities.
